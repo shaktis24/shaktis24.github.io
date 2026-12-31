@@ -20,14 +20,14 @@ html, body {
   color: var(--text);
   font-family: var(--font-body);
   font-weight: 300;
-  font-size: 16px;
-  line-height: 1.7;
+  font-size: 15px;
+  line-height: 1.65;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
 main {
-  max-width: 860px;
+  max-width: 720px;
   margin: 0 auto;
   padding: 36px 24px 48px;
 }
