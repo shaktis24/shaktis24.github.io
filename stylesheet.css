@@ -37,11 +37,12 @@ main {
 .intro {
   display: flex;
   align-items: baseline;
-  justify-content: space-between;
   flex-wrap: wrap;
-  gap: 16px;
+  gap: 32px;
   margin-bottom: 12px;
 }
+
+.intro h1.name { flex: 1; min-width: 0; }
 
 .about-body {
   display: flex;
@@ -79,8 +80,10 @@ h1.name {
 }
 
 .intro .links {
+  flex: 0 0 230px;
   margin: 0;
   font-size: 0.95rem;
+  text-align: center;
 }
 
 /* Sections */
