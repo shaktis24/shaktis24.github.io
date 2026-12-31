@@ -35,11 +35,6 @@ main {
 /* Header */
 
 .intro {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 16px;
   margin-bottom: 12px;
 }
 
@@ -78,9 +73,10 @@ h1.name {
   color: var(--text-muted);
 }
 
-.intro .links {
-  margin: 0;
-  font-size: 0.95rem;
+.about-photo .links {
+  margin: 10px 0 0 0;
+  font-size: 0.9rem;
+  text-align: center;
 }
 
 /* Sections */
