@@ -1,6 +1,6 @@
-# artsyminion04.github.io
+# shaktis24.github.io
 
-Personal website. Single-page, hand-coded, no build step. Deployed via GitHub Pages at <https://artsyminion04.github.io>.
+Personal website. Single-page, hand-coded, no build step. Deployed via GitHub Pages at <https://shaktis24.github.io>.
 
 ## Edit
 
