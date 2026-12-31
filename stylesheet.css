@@ -117,6 +117,8 @@ h1.name {
   list-style: none;
   padding-left: 0;
 }
+.blog-list li > span { display: inline; }
+.blog-list .pub-venue { margin-left: 6px; }
 
 .pub-title a {
   font-weight: 500;
