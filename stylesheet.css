@@ -1,0 +1,141 @@
+/* al-folio-inspired typography on a minimal single-page layout */
+
+:root {
+  --text: #1d1d1d;
+  --text-muted: #6c757d;
+  --accent: #3273dc;
+  --accent-hover: #205090;
+  --bg: #ffffff;
+  --rule: #e9ecef;
+  --font-body: "Roboto", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-head: "Roboto Slab", "Georgia", serif;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  font-weight: 300;
+  font-size: 16px;
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+main {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 72px 24px 48px;
+}
+
+/* Header */
+
+.intro {
+  display: flex;
+  align-items: flex-start;
+  gap: 32px;
+  margin-bottom: 40px;
+}
+
+.intro-text { flex: 1; min-width: 0; }
+
+.intro-photo img {
+  border-radius: 50%;
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  background: var(--rule);
+}
+
+h1.name {
+  font-family: var(--font-head);
+  font-weight: 500;
+  font-size: 2.1rem;
+  margin: 0 0 6px 0;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+}
+
+.affiliation {
+  margin: 0 0 12px 0;
+  color: var(--text-muted);
+}
+
+.links {
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+/* Sections */
+
+.section { margin: 40px 0; }
+
+.section h2 {
+  font-family: var(--font-head);
+  font-weight: 500;
+  font-size: 1.25rem;
+  margin: 0 0 12px 0;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--rule);
+  letter-spacing: -0.005em;
+}
+
+.section p { margin: 0 0 12px 0; }
+
+/* Publications list */
+
+ol.pubs {
+  list-style: decimal;
+  padding-left: 1.4em;
+  margin: 0;
+}
+
+ol.pubs li {
+  margin-bottom: 14px;
+  line-height: 1.55;
+}
+
+ol.pubs li > span { display: block; }
+
+.pub-title a {
+  font-weight: 500;
+  color: var(--text);
+}
+.pub-title a:hover { color: var(--accent); }
+
+.pub-authors { color: var(--text); }
+.pub-venue { color: var(--text-muted); }
+.pub-links { font-size: 0.92rem; }
+
+/* Links */
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+a:hover { color: var(--accent-hover); text-decoration: underline; }
+
+/* Footer */
+
+footer {
+  margin-top: 56px;
+  padding-top: 16px;
+  border-top: 1px solid var(--rule);
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  text-align: center;
+}
+
+/* Mobile */
+
+@media (max-width: 560px) {
+  main { padding: 40px 18px 32px; }
+  .intro { flex-direction: column-reverse; gap: 16px; }
+  .intro-photo img { width: 120px; height: 120px; }
+  h1.name { font-size: 1.8rem; }
+}
