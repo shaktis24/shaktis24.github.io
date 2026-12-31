@@ -88,15 +88,13 @@ h1.name {
 
 /* Sections */
 
-.section { margin: 24px 0 40px; }
+.section { margin: 20px 0; }
 
 .section h2 {
   font-family: var(--font-head);
   font-weight: 500;
   font-size: 1.25rem;
   margin: 0 0 12px 0;
-  padding-bottom: 6px;
-  border-bottom: 1px solid var(--rule);
   letter-spacing: -0.005em;
 }
 
